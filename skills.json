@@ -3,7 +3,7 @@
 		"id": "arendeth_improvised_weapons",
 		"name": "Improvised Weapons",
 		"image": 0,
-		"description": "Anything can be a weapon in the right hands. Sticks, pots, scissors, lutes, even a severed arm: this skill turns them into real weapons, with swings, sweeps, throws and dirty tricks that work with any improvised weapon in hand.\n\nYou can train this skill by using abilities and attacking with improvised weapons.\n\nYou start at level 10. To go further, craft a Book of Improvised Weapons once you reach level 44 and study it.",
+		"description": "Anything can be a weapon in the right hands. Sticks, pots, scissors, lutes, even a severed arm: this skill turns them into real weapons, with swings, sweeps, throws and dirty tricks that work with any improvised weapon in hand.\n\nYou can train this skill by using abilities and attacking with improvised weapons.\n\nYou start at level 10. To go further, craft a Book of Improvised Weapons once you reach level 44 and study it.\n\nCraft Improvised Weapons Primer at Adventuring 1 to raise your potential. Craft Improvised Weapons Practice Kit at Adventuring 2 to perform a skill drill.",
 		"combat_skill": true,
 		"exp_sources": [
 			{

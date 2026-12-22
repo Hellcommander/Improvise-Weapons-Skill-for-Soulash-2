@@ -1,0 +1,106 @@
+{
+    "id": "arendeth_improvised_weapons_wandering_trainer",
+    "name": "Scrapper's Field Drills",
+    "category": "wilderness",
+    "flavor": "A traveling Scrap Recycler is offering Improvised Weapons instruction in this region. A Scrap Peddler has brought gear and supplies for students.",
+    "icon": 0,
+    "small_icon": 0,
+    "rarity": "uncommon",
+    "trigger": {
+        "base_probability": 0.04
+    },
+    "duration": {
+        "type": "temporary",
+        "days": [
+            15,
+            30
+        ]
+    },
+    "max_per_region": 1,
+    "restrict_biomes": [
+        "hills",
+        "grasslands"
+    ],
+    "effects": [
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_improvised_weapons_event_trainer",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": []
+        },
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_improvised_weapons_event_merchant",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": [],
+            "trade_list": [
+                {
+                    "id": "347",
+                    "amount": 2
+                },
+                {
+                    "id": "803",
+                    "amount": 2
+                },
+                {
+                    "id": "346",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_improvised_weapons_training_primer",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_improvised_weapons_practice_kit",
+                    "amount": 2
+                },
+                {
+                    "id": "61",
+                    "amount": 3
+                },
+                {
+                    "id": "35",
+                    "amount": 2
+                },
+                {
+                    "id": "365",
+                    "amount": 1
+                },
+                {
+                    "id": "168",
+                    "amount": 1
+                },
+                {
+                    "id": "71",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_improvised_weapons_book_of_improvised_weapons",
+                    "amount": 1
+                },
+                {
+                    "id": "core_2_Stick",
+                    "amount": 1
+                },
+                {
+                    "id": "153",
+                    "amount": 1
+                },
+                {
+                    "id": "120",
+                    "amount": 1
+                }
+            ]
+        }
+    ],
+    "history_events": {
+        "begin": "A traveling Scrap Recycler has arrived to teach turning found objects into weapons.",
+        "end": "The traveling Scrap Recycler has moved on The traveling merchant has also moved on."
+    }
+}
